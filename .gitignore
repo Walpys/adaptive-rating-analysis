@@ -6,6 +6,7 @@ target/
 .idea/
 .idea
 AGENTS.md
+dependency-reduced-pom.xml
 ### IntelliJ IDEA ###
 .idea/modules.xml
 .idea/jarRepositories.xml
